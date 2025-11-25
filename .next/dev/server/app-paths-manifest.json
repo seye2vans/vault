@@ -1,0 +1,10 @@
+{
+  "/dashboard/deposit/page": "app/dashboard/deposit/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/profile/page": "app/dashboard/profile/page.js",
+  "/dashboard/transfer/page": "app/dashboard/transfer/page.js",
+  "/dashboard/withdraw/page": "app/dashboard/withdraw/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/signup/page": "app/signup/page.js"
+}
